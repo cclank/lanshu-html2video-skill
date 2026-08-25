@@ -5,8 +5,8 @@
 [![Remotion](https://img.shields.io/badge/Remotion-4.0.409-0b84f3.svg)](https://www.remotion.dev/)
 [![Node.js](https://img.shields.io/badge/Node.js-%E2%89%A520-339933.svg?logo=nodedotjs&logoColor=white)](#requirements)
 [![Platform](https://img.shields.io/badge/platform-macOS-111111.svg?logo=apple&logoColor=white)](#requirements)
-[![License](https://img.shields.io/github/license/cclank/html2video-skill)](./LICENSE)
-[![GitHub stars](https://img.shields.io/github/stars/cclank/html2video-skill?style=flat)](https://github.com/cclank/html2video-skill/stargazers)
+[![License](https://img.shields.io/github/license/cclank/lanshu-html2video-skill)](./LICENSE)
+[![GitHub stars](https://img.shields.io/github/stars/cclank/lanshu-html2video-skill?style=flat)](https://github.com/cclank/lanshu-html2video-skill/stargazers)
 
 把网页文章、研究页面或产品更新做成可审阅、可复现的 1920×1080 H.264 视频。Skill 负责内容提炼、分镜规则和质量门禁，内置的 Remotion 工程负责预览与渲染。
 
@@ -41,7 +41,7 @@ HARVEST 与 RENDER 由脚本确定性执行；READ 与 STORYBOARD 由 Codex 完�
 ## 安装
 
 ```bash
-git clone https://github.com/cclank/html2video-skill.git ~/.codex/skills/html2video
+git clone https://github.com/cclank/lanshu-html2video-skill.git ~/.codex/skills/html2video
 ```
 
 重新打开一个 Codex 任务后，可以直接提出类似请求：

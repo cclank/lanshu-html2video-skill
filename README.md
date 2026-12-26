@@ -135,6 +135,16 @@ work/<slug>/
 - 音乐需要由使用者自行提供，并确认网页图片、音频及其他素材的使用权。
 - 当前在 macOS 上完成完整验证；其他系统可能需要替换 `sips` 图像尺寸探测。
 
+## Star History
+
+<a href="https://www.star-history.com/?repos=cclank%2Flanshu-html2video-skill&amp;type=date&amp;legend=top-left">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=cclank/lanshu-html2video-skill&amp;type=date&amp;theme=dark&amp;legend=top-left" />
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=cclank/lanshu-html2video-skill&amp;type=date&amp;legend=top-left" />
+    <img alt="cclank/lanshu-html2video-skill 的 Star 增长曲线" src="https://api.star-history.com/chart?repos=cclank/lanshu-html2video-skill&amp;type=date&amp;legend=top-left" />
+  </picture>
+</a>
+
 ## 许可证与第三方组件
 
 本仓库自身代码以 [MIT License](./LICENSE) 发布。
